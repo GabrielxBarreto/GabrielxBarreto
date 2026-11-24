@@ -29,6 +29,7 @@ tecnologias, compreender problemas e transformá-los em soluções práticas.
 -  Desenvolvedor com foco em aplicações Full Stack.
 -  Interesse em arquitetura de software, algoritmos e estruturas de dados.
 -  Sempre buscando aprofundar conhecimentos e desenvolver novos projetos.
+-  No momento: Bolsista do gt-ciogon na RNP - Rede Nacional de Pesquisa.
 
 ## Tecnologias e ferramentas
 
