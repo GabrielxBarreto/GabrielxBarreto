@@ -16,8 +16,20 @@ tecnologias, compreender problemas e transformá-los em soluções práticas.
 </p>
  
 </div>
- 
+
 ---
+ 
+<div align="center">
+ 
+<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=GabrielxBarreto&theme=github-dark-blue&hide_border=true" alt="GitHub Streak">
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=GabrielxBarreto&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" alt="GitHub Stats">
+ 
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GabrielxBarreto&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages">
+ 
+<br><br>
+ 
+ 
+</div>
  
 ## Sobre mim
  
@@ -71,22 +83,6 @@ tecnologias, compreender problemas e transformá-los em soluções práticas.
 <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma">
 </p>
 <p>   <img src="https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino">   <img src="https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white" alt="Raspberry Pi"> </p>
- 
----
- 
-## 📊 GitHub Analytics
- 
-<div align="center">
- 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=GabrielxBarreto&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" alt="GitHub Stats">
- 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GabrielxBarreto&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages">
- 
-<br><br>
- 
-<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=GabrielxBarreto&theme=github-dark-blue&hide_border=true" alt="GitHub Streak">
- 
-</div>
  
 ---
  
