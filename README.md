@@ -1,9 +1,7 @@
 <div align="center">
  
 <img src="./banner.png" alt="Banner de Gabriel Barreto: Computação, Tecnologia e Criatividade" width="100%">
- 
-# Gabriel de Carvalho Barreto
- 
+
 ### Software Developer | Computer Science Student
  
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;Computer+Science+Student;Software+Engineering+Enthusiast;Always+Learning+and+Building" alt="Typing SVG">
